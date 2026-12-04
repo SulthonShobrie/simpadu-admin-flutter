@@ -2,7 +2,9 @@
 
 Aplikasi admin untuk mengelola data mahasiswa dan program studi pada sistem
 akademik Simpadu. Terpisah dari aplikasi mahasiswa
-([pbl-mahasiswa-kelompok-3](../pbl-mahasiswa-kelompok-3)), memakai API yang sama.
+([pbl-mahasiswa-kelompok-3](../pbl-mahasiswa-kelompok-3)), memakai kontrak API
+yang sama. Data demonya dilayani mock lokal karena server aslinya sudah tidak
+aktif.
 
 > Proyek akademik (Project Based Learning).
 
@@ -29,32 +31,19 @@ akademik Simpadu. Terpisah dari aplikasi mahasiswa
 
 ## Menjalankan
 
-```bash
-flutter pub get
-cp .env.example .env        # opsional
-flutter run
-```
-
-Konfigurasi base URL (`lib/services/api_service.dart`). Default-nya mock lokal;
-isi `.env` (tidak di-commit) untuk menunjuk server tim kalian:
-
-```
-BASE_URL=http://127.0.0.1:8874
-BASE_URL_MAHASISWA=http://127.0.0.1:8874
-```
-
-### Demo tanpa server kampus
+Backend asli proyek ini sudah tidak aktif (server kelas sudah dimatikan), jadi
+aplikasi default mengarah ke mock API `http://127.0.0.1:8874`:
 
 ```bash
-python ..\..\tools\mock_api.py   # http://127.0.0.1:8874
+python ..\..\tools\mock_api.py   # terminal 1
+flutter pub get && flutter run -d chrome   # terminal 2
 ```
 
-Lalu di `.env`:
+Mock-nya ada di `tools/mock_api.py` (satu folder di atas repo ini). Login menerima
+email & password apa saja. Jalankan di Chrome — mock mengirim header CORS.
 
-```
-BASE_URL=http://127.0.0.1:8874
-BASE_URL_MAHASISWA=http://127.0.0.1:8874
-```
+Kalau mau menunjuk server lain, salin `.env.example` jadi `.env` lalu isi
+`BASE_URL` dan `BASE_URL_MAHASISWA`.
 
 Login mock menerima email & password apa saja. Lebih baik jalankan di Chrome
 (`flutter run -d chrome`) karena mock mengirim header CORS.
