@@ -35,11 +35,12 @@ cp .env.example .env        # opsional
 flutter run
 ```
 
-Konfigurasi base URL (`lib/services/api_service.dart`):
+Konfigurasi base URL (`lib/services/api_service.dart`). Default-nya mock lokal;
+isi `.env` (tidak di-commit) untuk menunjuk server tim kalian:
 
 ```
-BASE_URL=https://be.karlearn.site
-BASE_URL_MAHASISWA=https://api-mahasiswa-4a.akufarish.my.id:8874
+BASE_URL=http://127.0.0.1:8874
+BASE_URL_MAHASISWA=http://127.0.0.1:8874
 ```
 
 ### Demo tanpa server kampus

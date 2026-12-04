@@ -7,10 +7,10 @@ import 'package:hit_api/models/api_models.dart';
 
 class ApiService {
   static String get _baseKarlearn =>
-      dotenv.get('BASE_URL', fallback: 'https://be.karlearn.site');
+      dotenv.get('BASE_URL', fallback: 'http://127.0.0.1:8874');
   static String get _baseMahasiswa => dotenv.get(
     'BASE_URL_MAHASISWA',
-    fallback: 'https://api-mahasiswa-4a.akufarish.my.id:8874',
+    fallback: 'http://127.0.0.1:8874',
   );
 
   String? _token;
