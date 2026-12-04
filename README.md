@@ -2,7 +2,7 @@
 
 Aplikasi admin untuk mengelola data mahasiswa dan program studi pada sistem
 akademik Simpadu. Terpisah dari aplikasi mahasiswa
-([pbl-mahasiswa-kelompok-3](../pbl-mahasiswa-kelompok-3)), memakai kontrak API
+([simpadu-mahasiswa-flutter](https://github.com/SulthonShobrie/simpadu-mahasiswa-flutter)), memakai kontrak API
 yang sama. Data demonya dilayani mock lokal karena server aslinya sudah tidak
 aktif.
 
