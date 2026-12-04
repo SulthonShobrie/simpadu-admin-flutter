@@ -35,12 +35,12 @@ Backend asli proyek ini sudah tidak aktif (server kelas sudah dimatikan), jadi
 aplikasi default mengarah ke mock API `http://127.0.0.1:8874`:
 
 ```bash
-python ..\..\tools\mock_api.py   # terminal 1
+python tools\mock_api.py   # terminal 1
 flutter pub get && flutter run -d chrome   # terminal 2
 ```
 
-Mock-nya ada di `tools/mock_api.py` (satu folder di atas repo ini). Login menerima
-email & password apa saja. Jalankan di Chrome — mock mengirim header CORS.
+Mock-nya ada di `tools/mock_api.py` — login menerima email & password apa saja.
+Jalankan di Chrome karena mock mengirim header CORS.
 
 Kalau mau menunjuk server lain, salin `.env.example` jadi `.env` lalu isi
 `BASE_URL` dan `BASE_URL_MAHASISWA`.
@@ -55,3 +55,7 @@ Login mock menerima email & password apa saja. Lebih baik jalankan di Chrome
 - `_safeListFromJson` menangani bentuk respons `{data: [...]}`, `{results: [...]}`,
   maupun list polos.
 - `flutter analyze` bersih dari error (hanya info deprecation bawaan SDK).
+
+## Lisensi
+
+MIT - lihat [LICENSE](LICENSE). Proyek akademik, dipublikasikan sebagai portofolio.
