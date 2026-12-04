@@ -11,6 +11,12 @@ aktif.
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)
 
+<p align="center">
+  <img src="docs/screenshots/01-login.png" width="215">
+  <img src="docs/screenshots/02-beranda.png" width="215">
+  <img src="docs/screenshots/03-mahasiswa.png" width="215">
+</p>
+
 ## Fitur
 
 | Fitur | Keterangan |
