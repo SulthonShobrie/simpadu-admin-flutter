@@ -9,7 +9,8 @@ import 'screens/main_navigation_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await dotenv.load(fileName: '.env');
+  // .env opsional: tanpa file itu, ApiService memakai baseUrl default di kodenya.
+  await dotenv.load(fileName: '.env', isOptional: true);
 
   runApp(
     MultiProvider(
